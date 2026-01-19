@@ -1,0 +1,18 @@
+{
+  "name": "ip_ranges",
+  "version": "0.1.0",
+  "description": "Utilities for downloading and querying IP range data locally",
+  "type": "module",
+  "scripts": {
+    "download:ip2location": "node scripts/downloadIp2Location.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "unzipper": "^0.11.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
